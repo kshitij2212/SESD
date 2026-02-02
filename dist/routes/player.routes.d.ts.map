@@ -1,0 +1,1 @@
+{"version":3,"file":"player.routes.d.ts","sourceRoot":"","sources":["../../src/routes/player.routes.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AACjC,OAAO,EAAE,MAAM,EAAE,MAAM,2BAA2B,CAAC;AAGnD,cAAM,YAAa,YAAW,MAAM;IACzB,IAAI,EAAE,MAAM,CAAc;IAC1B,MAAM,EAAE,MAAM,CAAY;IACjC,OAAO,CAAC,gBAAgB,CAAmB;;IAO3C,OAAO,CAAC,gBAAgB;CAO3B;AAED,eAAe,YAAY,CAAC"}

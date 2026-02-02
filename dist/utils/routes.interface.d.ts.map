@@ -1,0 +1,1 @@
+{"version":3,"file":"routes.interface.d.ts","sourceRoot":"","sources":["../../src/utils/routes.interface.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AAEjC,MAAM,WAAW,MAAM;IACnB,IAAI,CAAC,EAAE,MAAM,CAAC;IACd,MAAM,EAAE,MAAM,CAAC;CAClB"}
